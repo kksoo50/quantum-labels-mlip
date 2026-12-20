@@ -1,0 +1,5 @@
+{
+ "On-the-fly quantum MD ($10^5$ steps, forces to 1 kcal/mol/\u00c5 each step)": 8456114281221.843,
+ "ML potential from chemically accurate labels ($N$ = 100)": 15216776767.72282,
+ "This work: noisy energies + forces from one record": 2014881479.2364998
+}

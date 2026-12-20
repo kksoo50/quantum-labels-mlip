@@ -1,0 +1,5 @@
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pyscf==2.15.1
+openfermion==1.8.1

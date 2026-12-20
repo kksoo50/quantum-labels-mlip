@@ -1,0 +1,6 @@
+qiskit>=2.1,<2.7
+qiskit-ibm-runtime>=0.45,<0.50
+qiskit-aer>=0.17
+numpy
+scipy
+matplotlib

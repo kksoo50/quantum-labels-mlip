@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the Letter and this archive."
+title: "quantum-labels-mlip: code and data for 'Chemically Accurate Potential-Energy Surfaces from Fewer Quantum Shots than a Single Accurate Energy'"
+version: 2.0.0
+date-released: 2026-12-19
+authors:
+  - family-names: Kim
+    given-names: Kwang S.
+    affiliation: "Center for Superfunctional Materials, Department of Chemistry, Ulsan National Institute of Science and Technology (UNIST)"
+    orcid: "https://orcid.org/0000-0002-6929-5359"
+license: MIT
+repository-code: "https://github.com/kksoo50/quantum-labels-mlip"
+keywords: [quantum computing, machine-learned interatomic potentials, shot noise, Gaussian process, potential energy surface, nuclear forces]

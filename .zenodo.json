@@ -1,0 +1,25 @@
+{
+ "title": "quantum-labels-mlip: code and data for 'Chemically Accurate Potential-Energy Surfaces from Fewer Quantum Shots than a Single Accurate Energy'",
+ "upload_type": "software",
+ "version": "2.0.0",
+ "description": "Code, input data, emulated finite-shot labels, IBM Quantum hardware counts (ibm_fez, 15 December 2026) and the scripts that reproduce every figure and table of the Letter and its Supporting Information. A quantum computer is used as the label source of a classical machine-learned potential; energies and all nuclear gradients come from one measurement record, and the error of a gradient-enhanced Gaussian-process potential follows ε ≈ σ₁(κ/T)^½ in the total number of shots T.",
+ "creators": [
+  {
+   "name": "Kim, Kwang S.",
+   "affiliation": "Center for Superfunctional Materials, Department of Chemistry, Ulsan National Institute of Science and Technology (UNIST)",
+   "orcid": "0000-0002-6929-5359"
+  }
+ ],
+ "license": "MIT",
+ "access_right": "open",
+ "keywords": [
+  "quantum computing",
+  "machine-learned interatomic potentials",
+  "shot noise",
+  "Gaussian process",
+  "potential energy surface",
+  "nuclear forces",
+  "Fisher information",
+  "IBM Quantum"
+ ]
+}
